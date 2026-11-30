@@ -744,6 +744,22 @@ body:has(.publication-page) .hero {
     line-height: 1.55;
   }
 
+  .gtl-intro {
+    margin: 18px 0;
+    padding: 15px 18px;
+    border-left: 4px solid #315f7d;
+    background: #edf4f8;
+  }
+
+  .gtl-intro ul {
+    margin: 0;
+    padding-left: 1.35em;
+  }
+
+  .gtl-intro li + li {
+    margin-top: 5px;
+  }
+
   .gtl-controls {
     display: grid;
     grid-template-columns: minmax(220px, 1fr) minmax(150px, 220px) auto;
@@ -879,25 +895,11 @@ body:has(.publication-page) .hero {
     text-align: center;
   }
 
-  .gtl-notes {
-    margin-top: 18px;
-    padding: 14px 18px;
-    border-top: 1px solid #e8eaed;
-    color: #5f6368;
-    font-size: 13px;
-    line-height: 1.65;
-  }
-
-  .gtl-notes ul {
-    margin: 0;
-    padding-left: 1.4em;
-  }
-
-  .gtl-notes li + li {
-    margin-top: 4px;
-  }
-
   @media (max-width: 720px) {
+    .gtl-intro {
+      padding: 13px 15px;
+    }
+
     .gtl-controls {
       grid-template-columns: 1fr;
     }
@@ -952,10 +954,6 @@ body:has(.publication-page) .hero {
 
     .gtl-table tbody tr:hover {
       background: #ffffff;
-    }
-
-    .gtl-notes {
-      padding: 13px 4px 0;
     }
   }
 
