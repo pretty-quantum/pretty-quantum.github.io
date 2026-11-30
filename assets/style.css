@@ -879,6 +879,24 @@ body:has(.publication-page) .hero {
     text-align: center;
   }
 
+  .gtl-notes {
+    margin-top: 18px;
+    padding: 14px 18px;
+    border-top: 1px solid #e8eaed;
+    color: #5f6368;
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .gtl-notes ul {
+    margin: 0;
+    padding-left: 1.4em;
+  }
+
+  .gtl-notes li + li {
+    margin-top: 4px;
+  }
+
   @media (max-width: 720px) {
     .gtl-controls {
       grid-template-columns: 1fr;
@@ -934,6 +952,10 @@ body:has(.publication-page) .hero {
 
     .gtl-table tbody tr:hover {
       background: #ffffff;
+    }
+
+    .gtl-notes {
+      padding: 13px 4px 0;
     }
   }
 
