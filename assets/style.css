@@ -180,23 +180,6 @@ body {
   text-underline-offset: 2px;
 }
 
-/* ---------- Small info mark, as seen in Google Sites ---------- */
-
-.info-icon {
-  position: fixed;
-  left: 35px;
-  bottom: 12px;
-  width: 22px;
-  height: 22px;
-  border: 2px solid #555;
-  border-radius: 50%;
-  color: #555;
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 18px;
-  text-align: center;
-}
-
 /* ---------- Responsive ---------- */
 
 @media (max-width: 1050px) {
