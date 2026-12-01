@@ -2008,6 +2008,21 @@ presentations:
   location: Fields Institute, Toronto, Canada
   url: null
   note: null
+- id: dom-2026-096a0bfe
+  scope: domestic
+  fiscal_year: 2026
+  authors:
+  - 生田力三
+  title: 非線形量子光学に基づく量子ネットワーク
+  presentation_type: oral
+  presentation_date: '2026-11-24'
+  presentation_end_date: null
+  conference: 2026年度創発の場
+  conference_start: '2026-11-24'
+  conference_end: '2026-11-26'
+  location: OIST
+  url: null
+  note: null
 - id: dom-2026-4122122b
   scope: domestic
   fiscal_year: 2026
