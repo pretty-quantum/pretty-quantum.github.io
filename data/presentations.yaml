@@ -142,6 +142,23 @@ presentations:
   location: OIST, Okinawa, Japan
   url: https://www.oist.jp/conference/osp2025
   note: null
+- id: int-2025-9faa7335
+  scope: international
+  fiscal_year: 2025
+  authors:
+  - H. Shimizu
+  - R. Ikuta
+  - M. Takeoka
+  title: Enhancement of the rate-loss scaling for polarization entanglement distribution
+  presentation_type: oral
+  presentation_date: null
+  presentation_end_date: null
+  conference: The International Symposium on Quantum Science, Technology, and Innovation (Quantum Innovation 2025)
+  conference_start: '2025-07-29'
+  conference_end: '2025-07-31'
+  location: Congrès Square Grand Green Osaka, Osaka, Japan
+  url: null
+  note: null
 - id: int-2025-a357f64b
   scope: international
   fiscal_year: 2025
@@ -180,6 +197,24 @@ presentations:
   conference_start: '2025-07-29'
   conference_end: '2025-07-31'
   location: Congrès Square Grand Green Osaka, Osaka, Japan
+  url: null
+  note: null
+- id: int-2025-8acb7d3c
+  scope: international
+  fiscal_year: 2025
+  authors:
+  - Kiichiro Kuwahara
+  - Ayumu Kariya
+  - Rikizo Ikuta
+  - Takahiro Kodama
+  title: Remote Optical Sensing of Nephelometric Turbidity Units (NTU) Using PPLN-Based Green-to-C Band Wavelength Conversion
+  presentation_type: poster
+  presentation_date: '2025-07-03'
+  presentation_end_date: null
+  conference: 30th OptoElectronics and Communications Conference / International Conference on Photonics in Switching and Computing 2025 (OECC/PSC 2025)
+  conference_start: '2025-06-29'
+  conference_end: '2025-07-03'
+  location: Sapporo Convention Center, Sapporo, Japan
   url: null
   note: null
 - id: int-2025-edfc973e
@@ -282,6 +317,45 @@ presentations:
   location: Long Beach Convention Center, California, United States
   url: null
   note: null
+- id: int-2025-9afca969
+  scope: international
+  fiscal_year: 2025
+  authors:
+  - H. Shimizu
+  - J. Yoshimoto
+  - J. Ishi-Hayase
+  - R. Ikuta
+  - M. Takeoka
+  title: Heralded distribution of polarization entanglement using photon number basis Bell-state measurement
+  presentation_type: oral
+  presentation_date: null
+  presentation_end_date: null
+  conference: The 14th Advanced Lasers and Photon Sources (ALPS2025)
+  conference_start: '2025-04-21'
+  conference_end: '2025-04-25'
+  location: PACIFICO Yokohama, Yokohama, Japan
+  url: null
+  note: null
+- id: int-2025-e6629c70
+  scope: international
+  fiscal_year: 2025
+  authors:
+  - E. Kawai
+  - H. Shimizu
+  - O. Harata
+  - K. Tanji
+  - R. Ikuta
+  - M. Takeoka
+  title: Transmission of single-photon entanglement in 10 km fiber with dual-band phase stabilization
+  presentation_type: oral
+  presentation_date: null
+  presentation_end_date: null
+  conference: The 14th Advanced Lasers and Photon Sources (ALPS2025)
+  conference_start: '2025-04-21'
+  conference_end: '2025-04-25'
+  location: PACIFICO Yokohama, Yokohama, Japan
+  url: null
+  note: null
 - id: int-2025-b2c55c35
   scope: international
   fiscal_year: 2025
@@ -301,6 +375,25 @@ presentations:
   conference_start: '2025-04-21'
   conference_end: '2025-04-25'
   location: at PACIFICO Yokohama, Japan Poster (Student award
+  url: null
+  note: null
+- id: int-2024-171cac9f
+  scope: international
+  fiscal_year: 2024
+  authors:
+  - E. Kawai
+  - H. Shimizu
+  - K. Tanji
+  - R. Ikuta
+  - M. Takeoka
+  title: Phase stabilization using two different wavelengths for single-photon entanglement swapping
+  presentation_type: null
+  presentation_date: null
+  presentation_end_date: null
+  conference: International Symposium on Quantum Science, Technology, and Innovation (Quantum Innovation 2024)
+  conference_start: '2024-10-21'
+  conference_end: '2024-10-23'
+  location: sola city Conference Center, Tokyo, Japan
   url: null
   note: null
 - id: int-2024-ff47ab36
@@ -364,6 +457,26 @@ presentations:
   conference_start: '2024-10-21'
   conference_end: '2024-10-23'
   location: sola city Conference Center, Tokyo, Japan
+  url: null
+  note: null
+- id: int-2024-59165a1e
+  scope: international
+  fiscal_year: 2024
+  authors:
+  - H. Shimizu
+  - J. Yoshimoto
+  - J. Hayase
+  - T. Horikiri
+  - R. Ikuta
+  - M. Takeoka
+  title: State estimation of multi-partite single photon path entanglement
+  presentation_type: null
+  presentation_date: null
+  presentation_end_date: null
+  conference: 14th International Conference on Quantum Cryptography (QCrypt 2024)
+  conference_start: '2024-09-02'
+  conference_end: '2024-09-06'
+  location: Vigo, Spain
   url: null
   note: null
 - id: int-2024-42d6a6f1
@@ -468,6 +581,25 @@ presentations:
   conference_start: '2024-06-30'
   conference_end: '2024-07-05'
   location: Institut de Science et d’Ingénierie Supramoléculaires, Strasbourg, France
+  url: null
+  note: null
+- id: int-2024-5404ab91
+  scope: international
+  fiscal_year: 2024
+  authors:
+  - J. Yoshimoto
+  - H. Shimizu
+  - J. Ishi-Hayase
+  - R. Ikuta
+  - M. Takeoka
+  title: Simple quantum state tomography of single-photon entanglement
+  presentation_type: null
+  presentation_date: null
+  presentation_end_date: null
+  conference: The 13th Advanced Lasers and Photon Sources (ALPS2024)
+  conference_start: '2024-04-22'
+  conference_end: '2024-04-26'
+  location: PACIFICO Yokohama, Yokohama, Japan
   url: null
   note: null
 - id: int-2024-155d92b4
@@ -636,6 +768,24 @@ presentations:
   conference_start: '2023-06-26'
   conference_end: '2023-06-30'
   location: ICM center, Munich, Germany
+  url: null
+  note: null
+- id: int-2023-758ca7da
+  scope: international
+  fiscal_year: 2023
+  authors:
+  - W. Roga
+  - R. Ikuta
+  - T. Horikiri
+  - M. Takeoka
+  title: Efficient Dicke state distribution in network of lossy channels
+  presentation_type: null
+  presentation_date: null
+  presentation_end_date: null
+  conference: The 12th Advanced Lasers and Photon Sources (ALPS2023)
+  conference_start: '2023-04-18'
+  conference_end: '2023-04-21'
+  location: PACIFICO Yokohama, Yokohama, Japan
   url: null
   note: null
 - id: int-2023-0012a13c
@@ -2023,6 +2173,28 @@ presentations:
   location: OIST
   url: null
   note: null
+- id: dom-2026-0ab45676
+  scope: domestic
+  fiscal_year: 2026
+  authors:
+  - バンダリ シッダールタ
+  - 長谷川拓哉
+  - 徳山フリードリック萌音
+  - 佐久間大輔
+  - 生田力三
+  - 宮下真行
+  - 嶋田義皓
+  - 永山翔太
+  title: 量子もつれ光子対と古典光信号の多重伝送実証実験
+  presentation_type: oral
+  presentation_date: '2026-09-24'
+  presentation_end_date: null
+  conference: 2026年電子情報通信学会ソサイエティ大会
+  conference_start: '2026-09-23'
+  conference_end: '2026-09-25'
+  location: 北海道大学
+  url: https://pub.confit.atlas.jp/ja/event/society2026/presentation/B-10B-23
+  note: null
 - id: dom-2026-4122122b
   scope: domestic
   fiscal_year: 2026
@@ -2038,6 +2210,100 @@ presentations:
   conference_start: '2026-09-08'
   conference_end: '2026-09-11'
   location: 北海道大学札幌キャンパス
+  url: null
+  note: null
+- id: dom-2026-e778c09c
+  scope: domestic
+  fiscal_year: 2026
+  authors:
+  - 一居大貴
+  - 逵本吉朗
+  - 生田力三
+  - 藤原幹生
+  - 武岡正裕
+  - 加藤豪
+  - 和久井健太郎
+  title: 周波数多重entanglement swapping実験
+  presentation_type: oral
+  presentation_date: '2026-05-28'
+  presentation_end_date: null
+  conference: 量子情報技術研究会（QIT）
+  conference_start: '2026-05-27'
+  conference_end: '2026-05-29'
+  location: シンフォニアテクノロジー響ホール伊勢（伊勢市観光文化会館）
+  url: https://ken.ieice.org/ken/program/index.php?tgs_regid=38f0f7c3c2cab6190accbb0c399e37f1e261332de4f3100c97e05dc443514a3b
+  note: null
+- id: dom-2025-77c14b9d
+  scope: domestic
+  fiscal_year: 2025
+  authors:
+  - 島田聖久
+  - 逵本吉朗
+  - 生田力三
+  - 松田信幸
+  title: Hong-Ou Mandel 干渉を用いた量子状態トモグラフィ
+  presentation_type: poster
+  presentation_date: '2026-03-15'
+  presentation_end_date: null
+  conference: 第73回応用物理学会春季学術講演会
+  conference_start: null
+  conference_end: null
+  location: 東京科学大学 大岡山キャンパス
+  url: null
+  note: null
+- id: dom-2025-ea26204a
+  scope: domestic
+  fiscal_year: 2025
+  authors:
+  - Siddartha Bhandari
+  - Takuya Hasegawa
+  - Monet Tokuyama Friedrich
+  - Daisuke Sakuma
+  - Rikizo Ikuta
+  - Masayuki Miyashita
+  - Yoshiaki Shimada
+  - Shota Nagayama
+  title: Evaluation of SpRS Noise Towards the Realization of Classical and Quantum Multiplexed Networks
+  presentation_type: null
+  presentation_date: '2026-03-09'
+  presentation_end_date: null
+  conference: 2026年電子情報通信学会 総合大会
+  conference_start: null
+  conference_end: null
+  location: 九州産業大学
+  url: null
+  note: null
+- id: dom-2025-e28eb088
+  scope: domestic
+  fiscal_year: 2025
+  authors:
+  - 生田力三
+  title: パネルセッション1「量子通信・ネットワークの研究ってナニ？（その1）」
+  presentation_type: invited
+  presentation_date: '2025-10-17'
+  presentation_end_date: null
+  conference: 第1回量子通信・ネットワーク研究ワークショップ
+  conference_start: '2025-10-17'
+  conference_end: '2025-10-17'
+  location: 成蹊大学
+  url: null
+  note: null
+- id: dom-2025-1f9f1153
+  scope: domestic
+  fiscal_year: 2025
+  authors:
+  - 桑原基一郎
+  - 狩屋歩夢
+  - 生田力三
+  - 小玉崇宏
+  title: クロロフィル濃度に応じた緑帯からＣ帯への変換を備えた透過型緑光リモートセンサ
+  presentation_type: null
+  presentation_date: null
+  presentation_end_date: null
+  conference: 2025年電子情報通信学会ソサイエティ大会
+  conference_start: '2025-09-09'
+  conference_end: '2025-09-12'
+  location: null
   url: null
   note: null
 - id: dom-2025-896f1390
