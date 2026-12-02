@@ -37,6 +37,24 @@ presentations:
   location: Beijing International Convention Center, Beijing, China
   url: null
   note: null
+- id: int-2026-8f502c38
+  scope: international
+  fiscal_year: 2026
+  authors:
+  - Kiyohisa Shimada
+  - Yoshiaki Tsujimoto
+  - Rikizo Ikuta
+  - Nobuyuki Matsuda
+  title: Quantum State Tomography of Photonic Frequency-Encoded States via Hong-Ou-Mandel Interference
+  presentation_type: poster
+  presentation_date: null
+  presentation_end_date: null
+  conference: 12th International Single Photon Workshop 2026 (SPW2026)
+  conference_start: '2026-07-05'
+  conference_end: '2026-07-10'
+  location: University of Naples Federico II, Campus San Giovanni a Teduccio, Naples, Italy
+  url: https://spw2026.org/spw2026_website_programme/static/src/papers/poster/8043.pdf
+  note: null
 - id: int-2026-dee8616e
   scope: international
   fiscal_year: 2026
@@ -2211,6 +2229,24 @@ presentations:
   conference_end: '2026-09-11'
   location: 北海道大学札幌キャンパス
   url: null
+  note: null
+- id: dom-2026-5b87ecab
+  scope: domestic
+  fiscal_year: 2026
+  authors:
+  - 島田聖久
+  - 逵本吉朗
+  - 生田力三
+  - 松田信幸
+  title: Hong-Ou-Mandel干渉による時間-周波数量子状態トモグラフィ
+  presentation_type: oral
+  presentation_date: '2026-09-10'
+  presentation_end_date: null
+  conference: 第87回応用物理学会秋季学術講演会
+  conference_start: '2026-09-08'
+  conference_end: '2026-09-11'
+  location: 北海道大学札幌キャンパス
+  url: https://pub.confit.atlas.jp/ja/event/jsap2026a/presentation/10p-F212-7
   note: null
 - id: dom-2026-e778c09c
   scope: domestic
