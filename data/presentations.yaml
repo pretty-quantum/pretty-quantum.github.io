@@ -2213,6 +2213,40 @@ presentations:
   location: 北海道大学
   url: https://pub.confit.atlas.jp/ja/event/society2026/presentation/B-10B-23
   note: null
+- id: dom-2026-cd4152d4
+  scope: domestic
+  fiscal_year: 2026
+  authors:
+  - 平野蔵馬
+  - 生田力三
+  - 山本俊
+  title: 共振器増強自発パラメトリック下方変換を用いた周波数多重二光子干渉
+  presentation_type: oral
+  presentation_date: '2026-09-11'
+  presentation_end_date: null
+  conference: 第87回応用物理学会秋季学術講演会
+  conference_start: '2026-09-08'
+  conference_end: '2026-09-11'
+  location: 北海道大学札幌キャンパス
+  url: https://pub.confit.atlas.jp/ja/event/jsap2026a/presentation/11p-E311-9
+  note: null
+- id: dom-2026-83f5e378
+  scope: domestic
+  fiscal_year: 2026
+  authors:
+  - 渡部幹太
+  - 山本俊
+  - 生田力三
+  title: 光周波数コム励起 SPDC による周波数コム状単一光子の伝令付き生成
+  presentation_type: oral
+  presentation_date: '2026-09-10'
+  presentation_end_date: null
+  conference: 第87回応用物理学会秋季学術講演会
+  conference_start: '2026-09-08'
+  conference_end: '2026-09-11'
+  location: 北海道大学札幌キャンパス
+  url: https://pub.confit.atlas.jp/ja/event/jsap2026a/presentation/10p-C212-18
+  note: null
 - id: dom-2026-4122122b
   scope: domestic
   fiscal_year: 2026
