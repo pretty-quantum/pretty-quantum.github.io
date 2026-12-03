@@ -125,6 +125,19 @@ body {
   letter-spacing: 1.2px;
 }
 
+.home-hero {
+  flex-direction: column;
+}
+
+.hero-japanese-name {
+  margin: 12px 0 0;
+  color: #737873;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0.12em;
+}
+
 /* ---------- Common content width ---------- */
 
 .content-width {
@@ -999,6 +1012,11 @@ body:has(.publication-page) .hero {
 
   .hero h1 {
     font-size: 28px;
+  }
+
+  .hero-japanese-name {
+    margin-top: 9px;
+    font-size: 14px;
   }
 
   .year-section h2,
