@@ -351,8 +351,9 @@ sections:
   - year: 2021
     title: EX-ARM
     content:
-    - 量子コンピュータ
-    note: []
+    - 入谷重工の実用型量子コンピュータ「ユグ」
+    note:
+    - 5話
   - year: 2022
     title: アカデミックSOS
     content:
