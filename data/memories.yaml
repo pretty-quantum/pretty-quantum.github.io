@@ -1,6 +1,16 @@
 schema_version: 1
 photo_dir: assets/memories
 memories:
+- id: memory-e1c4e423
+  event:
+    scope: international
+    title: International Workshop on Realizing Quantum Networks 2026
+    date_start: '2026-12-11'
+    date_end: '2026-12-12'
+    location: WINC AICHI
+  comment: いろんな人と議論や交流をすることができ、大変有意義な会議でした。久々の矢場とんを楽しめたのも良かったです。また、スガキヤに立ち寄ったところ初音ミクとコラボしているのを思いがけず知ることができ、夢の共演感があってとてもワクワクしました。
+  photos:
+  - 20261211.jpg
 - presentation_id: int-2026-137bf1c9
   comment: 招待講演と座談会で登壇しました。大変楽しい会議でした。原木からカットしてもらった生ハムが非常に美味でした。あと、レモンがめちゃくちゃおいしかったです。口に入れた瞬間あまりにもおいしくて文字通りアッと驚きました。
   photos:
