@@ -701,6 +701,16 @@ body:has(.publication-page) .hero {
     .qja-intro {
       padding: 13px 15px;
     }
+
+    .qja-table-frame {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .qja-table th,
+    .qja-table td {
+      border-right: 0;
+    }
   }
 
   @media print {
